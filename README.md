@@ -4,8 +4,6 @@
      Minimal · Modern · Developer-focused
 ====================================================== -->
 
-
-
 <!-- ================= HERO SECTION ================= -->
 
 <div align="center">
@@ -13,7 +11,7 @@
 <img
   src="assets/hero.svg"
   width="100%"
-  alt="Chathuka Pehesara | Software Engineering and Artificial Intelligence"
+  alt="Chathuka Pehesara | Artificial Intelligence and Software Engineering"
 />
 
 <br/>
@@ -25,7 +23,6 @@
   />
 </a>
 &nbsp;
-
 <a href="https://www.linkedin.com/in/chathuka-pehesara-5bb993398/">
   <img
     src="https://img.shields.io/badge/LINKEDIN-202027?style=for-the-badge&logo=linkedin&logoColor=white"
@@ -33,7 +30,6 @@
   />
 </a>
 &nbsp;
-
 <a href="mailto:ChathukaPehesara02@gmail.com">
   <img
     src="https://img.shields.io/badge/CONTACT-202027?style=for-the-badge&logo=gmail&logoColor=white"
@@ -45,35 +41,32 @@
 
 </div>
 
-<!-- ================= END HERO ================= -->
-
-
 ---
 
 ## 01 / About Me
 
-I'm **Chathuka Pehesara**, an undergraduate specializing in Artificial Intelligence at the Sri Lanka Institute of Information Technology (SLIIT).
+I'm **Chathuka Pehesara**, a third-year IT undergraduate specializing in Artificial Intelligence at the **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-I enjoy working at the intersection of software engineering and artificial intelligence — turning technical ideas into practical applications.
+My interests lie in building software that combines practical engineering with intelligent technologies. I enjoy exploring how AI models, backend systems and user-facing applications can work together to solve real-world problems.
 
-- Currently building full-stack applications and AI-powered systems.
-- Exploring machine learning, generative AI and cloud infrastructure.
-- Interested in scalable backend architectures and thoughtful UI/UX.
-- Always learning, experimenting and building something new.
+- Developing full-stack applications and AI-integrated systems.
+- Working with machine learning and computer vision.
+- Exploring Generative AI, RAG and agentic workflows.
+- Interested in backend engineering, system design and application architecture.
 
-> Code with purpose. Design with empathy.
+> Building useful things through continuous learning and experimentation.
 
 ---
 
 ## 02 / Technology Stack
 
-**Languages**
+**Programming Languages**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,c&theme=dark" />
 </p>
 
-**Frontend & Backend**
+**Frontend & Backend Development**
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,spring,nodejs,fastapi&theme=dark" />
@@ -82,67 +75,68 @@ I enjoy working at the intersection of software engineering and artificial intel
 **AI / Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" />
 </p>
 
-**Database, Cloud & Tools**
+**Databases, Tools & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,docker,git,github,vscode,postman,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,vscode,postman,linux&theme=dark" />
 </p>
 
 ---
 
 ## 03 / Selected Projects
 
-A few things I've been working on.
+A selection of projects exploring artificial intelligence, software engineering and practical problem-solving.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 AI Customer Support Platform
+### 👁️ SituVision AI
 
-Multi-tenant AI customer support system using retrieval-augmented generation and vector search.
+A computer vision-based situational understanding system that processes visual input and integrates AI-powered analysis with live application telemetry.
 
 **Technologies**
 
-`FastAPI` `LangChain` `OpenAI` `Pinecone`
+`Python` `YOLOv8` `OpenCV` `Gemini` `FastAPI` `WebSockets`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🐍 Snake Venom Classifier
 
-An AI-based snake identification system combining image classification and an accessible species information platform.
+A snake identification project combining image classification with an accessible information platform to help users understand snake species.
 
 **Technologies**
 
-`Python` `TensorFlow` `FastAPI` `PWA`
+`React` `TensorFlow.js` `Python` `FastAPI` `Node.js` `Gemini`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Tariff Bill Forecaster
+### 🚀 Innovation Collaboration Hub (Co Hub)
 
-A machine-learning-powered electricity bill forecasting application designed around Sri Lankan domestic electricity tariffs.
+A collaborative platform designed to connect student innovators, organize project teams and support collaboration through shared workspaces and real-time communication.
 
 **Technologies**
 
-`Python` `FastAPI` `Next.js` `Machine Learning`
+`Next.js` `Express.js` `Prisma` `PostgreSQL` `FastAPI` `Socket.io` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Tea Plantation Management
+### 🌱 TeaPlanter
 
-A full-stack plantation management platform integrating resource management, tea leaf disease detection and price prediction.
+A plantation management platform combining resource management with AI-based tea leaf disease detection and tea price prediction.
 
 **Technologies**
 
-`Spring Boot` `React` `PostgreSQL` `CNN`
+`Java` `Spring Boot` `React` `PostgreSQL` `CNN`
 
 </td>
 </tr>
@@ -165,16 +159,15 @@ A full-stack plantation management platform integrating resource management, tea
 
 ---
 
-## 05 / Beyond the Code
+## 05 / Current Interests
 
-I believe good software is more than functionality. It's about solving real problems, understanding people and creating experiences that make technology useful.
+Areas I'm continuing to explore and develop through projects and practical experimentation:
 
-Currently exploring:
-
-- Generative AI and intelligent agents
-- Cloud-native application development
-- Applied machine learning
-- Software architecture and engineering practices
+- Generative AI and Retrieval-Augmented Generation (RAG)
+- Agentic AI and multi-agent workflows
+- Applied machine learning and computer vision
+- Backend development and software architecture
+- Building and deploying practical AI applications
 
 ---
 
@@ -182,7 +175,7 @@ Currently exploring:
 
 ### Let's Build Something Meaningful.
 
-Open to interesting collaborations, engineering discussions and opportunities to build impactful products.
+Open to interesting collaborations, engineering discussions and opportunities to build useful technology.
 
 <br/>
 
